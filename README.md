@@ -1,16 +1,57 @@
-# React + Vite
+# 🤖 AI-Powered Selenium Generator & Executor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, full-stack web application that leverages Google's **Gemini AI** to instantly generate, modify, and execute robust Java Selenium automation scripts based on simple natural language prompts.
 
-Currently, two official plugins are available:
+## ✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Natural Language to Code:** Simply type what you want to test (e.g., *"Login to demo site and verify the dashboard"*), and the AI instantly generates a complete, production-ready Java Selenium script.
+- **Interactive Code Editor:** Features a built-in, syntax-highlighted code editor. You can write your own tests from scratch, edit AI-generated code, or ask the AI to modify specific parts of your code on the fly.
+- **One-Click Execution Engine:** Run your Selenium tests directly from the browser! The built-in Node.js backend seamlessly compiles your Java code and executes it using an embedded Maven engine.
+- **Interactive Graphical Reports:** Automatically tracks every browser action (clicks, navigation, text input) and generates a beautiful, interactive **ExtentReport**. View the report directly in the app or download it as an HTML file.
+- **Multi-Framework Support:** Dynamically supports both **TestNG** and **JUnit 5**, intelligently configuring the testing environment based on the AI's output.
+- **Premium UI/UX:** Built with React and Vite, featuring a sleek, responsive, glassmorphism design with an elegant animated ambient mesh gradient background.
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React.js, Vite, Vanilla CSS3, Lucide-React
+- **Backend:** Node.js, Express.js, Child Processes
+- **AI Integration:** Google Generative AI (Gemini 3.5 Flash)
+- **Execution Engine:** Java (JDK), Apache Maven, Selenium WebDriver
+- **Reporting:** ExtentReports 5
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js installed
+- Java Development Kit (JDK 11 or higher) installed
+- Chrome or Edge browser installed
+
+### Setup
+
+1. **Clone the repository**
+   \`\`\`bash
+   git clone https://github.com/Uditkumar889/selenium-generator.git
+   cd selenium-generator
+   \`\`\`
+
+2. **Configure your API Key**
+   Create a `.env` file in the root directory and add your Google Gemini API key:
+   \`\`\`env
+   VITE_GEMINI_API_KEY=your_actual_api_key_here
+   \`\`\`
+
+3. **Install Dependencies**
+   \`\`\`bash
+   npm install
+   cd backend && npm install
+   cd ..
+   \`\`\`
+
+4. **Start the Application**
+   Run the development environment (starts both the React frontend and Node backend):
+   \`\`\`bash
+   npm run dev
+   \`\`\`
+
+## 🔒 Security Note
+This project securely handles API keys using environment variables. The `.env` file is explicitly ignored in the `.gitignore` to prevent accidental credential leakage. Ensure you never commit your raw API key to version control.
